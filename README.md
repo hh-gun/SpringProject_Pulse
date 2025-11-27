@@ -18,3 +18,6 @@ http://localhost:8080/pulse/index.do
 
 ### Swagger UI
 http://localhost:8080/pulse/swagger-ui.html
+
+### Google Drive
+https://drive.google.com/drive/folders/1QgN7RmlYjCllmEZqNm5J2Bwj4VDReB0a?usp=sharing
